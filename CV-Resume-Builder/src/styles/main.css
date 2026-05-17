@@ -1,0 +1,32 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+#root{
+    height: 100vh;
+}
+.info-section{
+    background-color: rgb(112, 183, 90);
+    width: 40%;
+    height: 100vh;
+    overflow: scroll;
+    scrollbar-width: none;
+    
+}
+
+.resumeContainer{
+    height: 100vh;
+    background-color: rgb(196, 196, 197);
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.resumeAndInfoContainer{
+    
+    display: flex;
+    flex-direction: row;
+}

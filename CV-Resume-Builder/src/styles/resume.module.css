@@ -1,0 +1,81 @@
+:root{
+    font-family: 'Times New Roman', Times, serif;
+}
+.infoContainer{
+    background-color: white;
+    height: 90%;
+    width: 55%;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 30px;
+}
+
+.name p{
+    font-family: 'Times New Roman', Times, serif;
+    color: black;
+    font-size: 1.3rem;
+}
+
+.contact p{
+     font-family: 'Times New Roman', Times, serif;
+    color: black;
+    font-size: 0.7rem;
+}
+
+.contact{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 100%;
+}
+
+.nameAndContact{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+
+}
+
+
+.educationContainer p{
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 0.7rem;
+}
+
+.educationContainer hr{
+    color: black;
+    margin-top: 0;
+}
+
+.separate{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.experienceContainer{
+    margin-top: 1rem;
+}
+
+.experienceContainer p{
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 0.7rem;
+}
+
+.experienceContainer hr{
+    color: black;
+    margin-top: 0;
+}
+
+.experienceContainer li{
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 0.6rem;
+    margin-left: 1.3rem;
+}
+
